@@ -53,7 +53,7 @@
 </table>
 
 <p align="left">
-  Everything I've built is on <a href="https://github.com/hollali?tab=repositories">GitHub</a>, and there's a bit more about me on my <a href="https://hollali.netlify.app/">portfolio</a>. If you want to talk shop, or just swap notes on building for Ghana, my inbox is always open.
+  Everything I've built is on <a href="https://github.com/hollali?tab=repositories">GitHub</a>, and there's a bit more about me on my <a href="https://hollali.dev/">portfolio</a>. If you want to talk shop, or just swap notes on building for Ghana, my inbox is always open.
 </p>
 
 <br/>
