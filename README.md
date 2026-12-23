@@ -67,8 +67,8 @@
   <a href="https://linkedin.com/in/kelvin-quarshie-18600b225">
     <img src="https://img.shields.io/badge/LinkedIn-Kelvin%20Quarshie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://hollali.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-hollali.netlify.app-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://hollali.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-hollali.dev-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
